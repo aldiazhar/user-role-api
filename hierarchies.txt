@@ -1,0 +1,70 @@
+
+Hirarki 1:
+Master GT 1
+├── Home GT 2 (10% override to Master GT 1, 10% direct commission)
+│   └── Master GT 3 (10% override to Home GT 2, 20% direct commission)
+│       └── City GT 4 (5% override to Master GT 3, 15% direct commission)
+│           └── Home GT 4 (5% override to City GT 4, 10% direct commission)
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+└── Master GT 2 (5% override to Master GT 1, 20% direct commission)
+
+Hirarki 2:
+Master GT 1
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+│   └── Home GT 3 (10% override to City GT 2, 10% direct commission)
+├── Master GT 2 (5% override to Master GT 1, 20% direct commission)
+└── Home GT 4 (10% override to Master GT 1, 10% direct commission)
+
+Hirarki 3:
+Master GT 1
+├── Home GT 2 (10% override to Master GT 1, 10% direct commission)
+│   └── City GT 3 (5% override to Home GT 2, 15% direct commission)
+└── City GT 4 (5% override to Master GT 1, 15% direct commission)
+
+Hirarki 4:
+Master GT 1
+├── Master GT 2 (5% override to Master GT 1, 20% direct commission)
+│   └── Home GT 3 (10% override to Master GT 2, 10% direct commission)
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+└── Home GT 4 (10% override to Master GT 1, 10% direct commission)
+
+Hirarki 5:
+Master GT 1
+├── Home GT 2 (10% override to Master GT 1, 10% direct commission)
+│   └── Master GT 3 (10% override to Home GT 2, 20% direct commission)
+│       └── Home GT 4 (10% override to Master GT 3, 10% direct commission)
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+└── Master GT 4 (5% override to Master GT 1, 20% direct commission)
+
+Hirarki 6:
+Master GT 1
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+├── Home GT 3 (10% override to Master GT 1, 10% direct commission)
+│   └── City GT 4 (5% override to Home GT 3, 15% direct commission)
+└── Master GT 5 (5% override to Master GT 1, 20% direct commission)
+
+Hirarki 7:
+Master GT 1
+├── Master GT 2 (5% override to Master GT 1, 20% direct commission)
+│   └── City GT 3 (5% override to Master GT 2, 15% direct commission)
+│       └── Home GT 4 (5% override to City GT 3, 10% direct commission)
+└── Home GT 5 (10% override to Master GT 1, 10% direct commission)
+
+Hirarki 8:
+Master GT 1
+├── Home GT 2 (10% override to Master GT 1, 10% direct commission)
+│   └── City GT 3 (5% override to Home GT 2, 15% direct commission)
+└── City GT 4 (5% override to Master GT 1, 15% direct commission)
+
+Hirarki 9:
+Master GT 1
+├── City GT 2 (5% override to Master GT 1, 15% direct commission)
+└── Master GT 3 (5% override to Master GT 1, 20% direct commission)
+    └── Home GT 4 (10% override to Master GT 3, 10% direct commission)
+
+Hirarki 10:
+Master GT 1
+├── Home GT 2 (10% override to Master GT 1, 10% direct commission)
+│   └── Master GT 3 (10% override to Home GT 2, 20% direct commission)
+│       └── City GT 4 (5% override to Master GT 3, 15% direct commission)
+└── City GT 2 (5% override to Master GT 1, 15% direct commission)
